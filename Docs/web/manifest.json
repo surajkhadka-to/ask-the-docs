@@ -1,0 +1,562 @@
+[
+  {
+    "topic": "tfsa",
+    "title": "Tax-free Savings Account (TFSA)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account.html",
+    "file": "web\\tfsa\\index.md",
+    "words": 1070,
+    "page_modified": "2025-10-27"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Calculate your TFSA contribution room",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+    "file": "web\\tfsa\\contributing_calculate-room.md",
+    "words": 1118,
+    "page_modified": "2026-02-20"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you over-contribute to a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html",
+    "file": "web\\tfsa\\contributing_overcontribute.md",
+    "words": 546,
+    "page_modified": "2026-01-06"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Withdrawing from a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html",
+    "file": "web\\tfsa\\withdraw.md",
+    "words": 836,
+    "page_modified": "2026-02-20"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you have to pay tax on a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/owing-tax/pay.html",
+    "file": "web\\tfsa\\owing-tax_pay.md",
+    "words": 725,
+    "page_modified": "2025-10-10"
+  },
+  {
+    "topic": "tfsa",
+    "title": "What is a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "file": "web\\tfsa\\what.md",
+    "words": 535,
+    "page_modified": "2026-09-17"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Opening a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/opening.html",
+    "file": "web\\tfsa\\opening.md",
+    "words": 568,
+    "page_modified": "2025-10-10"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Contributing to a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing.html",
+    "file": "web\\tfsa\\contributing.md",
+    "words": 127,
+    "page_modified": "2026-01-06"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Requesting a TFSA transfer",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/transfer.html",
+    "file": "web\\tfsa\\transfer.md",
+    "words": 721,
+    "page_modified": "2026-09-17"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Owing tax on a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/owing-tax.html",
+    "file": "web\\tfsa\\owing-tax.md",
+    "words": 142,
+    "page_modified": "2026-01-06"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If a TFSA holder dies",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder.html",
+    "file": "web\\tfsa\\death-of-holder.md",
+    "words": 59,
+    "page_modified": "2025-10-10"
+  },
+  {
+    "topic": "tfsa",
+    "title": "How non-residency affects your TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/non-resident.html",
+    "file": "web\\tfsa\\non-resident.md",
+    "words": 1265,
+    "page_modified": "2025-10-10"
+  },
+  {
+    "topic": "tfsa",
+    "title": "Before you contribute to a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+    "file": "web\\tfsa\\contributing_before.md",
+    "words": 1773,
+    "page_modified": "2026-02-20"
+  },
+  {
+    "topic": "tfsa",
+    "title": "How to contribute to a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/how.html",
+    "file": "web\\tfsa\\contributing_how.md",
+    "words": 1162,
+    "page_modified": "2026-02-20"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you owe tax on non-resident TFSA contributions",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/owing-tax/non-resident.html",
+    "file": "web\\tfsa\\owing-tax_non-resident.md",
+    "words": 697,
+    "page_modified": "2025-10-14"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you owe tax on excess TFSA amounts",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/owing-tax/excess.html",
+    "file": "web\\tfsa\\owing-tax_excess.md",
+    "words": 913,
+    "page_modified": "2025-10-14"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you owe tax on non-permitted TFSA investments",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/owing-tax/non-permitted-investment.html",
+    "file": "web\\tfsa\\owing-tax_non-permitted-investment.md",
+    "words": 2210,
+    "page_modified": "2026-01-20"
+  },
+  {
+    "topic": "tfsa",
+    "title": "What happens when a TFSA holder is deceased",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/what-happens.html",
+    "file": "web\\tfsa\\death-of-holder_what-happens.md",
+    "words": 591,
+    "page_modified": "2026-10-06"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you are a successor holder of a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/successor-holder.html",
+    "file": "web\\tfsa\\death-of-holder_successor-holder.md",
+    "words": 1307,
+    "page_modified": "2026-02-20"
+  },
+  {
+    "topic": "tfsa",
+    "title": "If you are a designated beneficiary of a TFSA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/beneficiary.html",
+    "file": "web\\tfsa\\death-of-holder_beneficiary.md",
+    "words": 1286,
+    "page_modified": "2026-08-12"
+  },
+  {
+    "topic": "fhsa",
+    "title": "First Home Savings Account (FHSA)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
+    "file": "web\\fhsa\\index.md",
+    "words": 414,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Opening your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-your-fhsas.html",
+    "file": "web\\fhsa\\opening-your-fhsas.md",
+    "words": 1746,
+    "page_modified": "2026-07-22"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Participating in your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "file": "web\\fhsa\\contributing-your-fhsa.md",
+    "words": 4965,
+    "page_modified": "2026-09-17"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Transfers into your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/transfers-into-your-fhsas.html",
+    "file": "web\\fhsa\\transfers-into-your-fhsas.md",
+    "words": 3904,
+    "page_modified": "2026-08-17"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Withdrawals and transfers out of your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
+    "file": "web\\fhsa\\withdrawals-transfers-out-your-fhsas.md",
+    "words": 6575,
+    "page_modified": "2026-02-10"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Tax deductions for FHSA contributions",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+    "file": "web\\fhsa\\tax-deductions-fhsa-contributions.md",
+    "words": 3423,
+    "page_modified": "2026-04-15"
+  },
+  {
+    "topic": "fhsa",
+    "title": "What happens if you contribute or transfer too much to your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/what-happens-contribute-transfer-too-much.html",
+    "file": "web\\fhsa\\what-happens-contribute-transfer-too-much.md",
+    "words": 4477,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Closing your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/closing-your-fhsa.html",
+    "file": "web\\fhsa\\closing-your-fhsa.md",
+    "words": 1479,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Life events and First Home Savings Accounts (FHSAs)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/life-events-first-home-savings-accounts.html",
+    "file": "web\\fhsa\\life-events-first-home-savings-accounts.md",
+    "words": 72,
+    "page_modified": "2026-05-19"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Investments in your FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/investments-your-fhsa.html",
+    "file": "web\\fhsa\\investments-your-fhsa.md",
+    "words": 2269,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Reporting FHSA activities on your income tax and benefit return",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/reporting-fhsa-activities-income-benefit-return.html",
+    "file": "web\\fhsa\\reporting-fhsa-activities-income-benefit-return.md",
+    "words": 1677,
+    "page_modified": "2026-02-05"
+  },
+  {
+    "topic": "fhsa",
+    "title": "FHSA taxes payable, assessments and reassessments",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/fhsa-tax-payable-assessments-reassessments.html",
+    "file": "web\\fhsa\\fhsa-tax-payable-assessments-reassessments.md",
+    "words": 2301,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Definitions for FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/definitions.html",
+    "file": "web\\fhsa\\definitions.md",
+    "words": 7167,
+    "page_modified": "2026-02-05"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Non-residents and FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/non-residents-and-fhsas.html",
+    "file": "web\\fhsa\\non-residents-and-fhsas.md",
+    "words": 295,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Death and FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/death-and-fhsas.html",
+    "file": "web\\fhsa\\death-and-fhsas.md",
+    "words": 9114,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "fhsa",
+    "title": "Breakdown of a marriage or common-law partnership and FHSAs",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/ending-your-marriage-common-law-partnership.html",
+    "file": "web\\fhsa\\ending-your-marriage-common-law-partnership.md",
+    "words": 1952,
+    "page_modified": "2026-02-02"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Credit cards",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards.html",
+    "file": "web\\credit-cards\\index.md",
+    "words": 234,
+    "page_modified": "2025-10-22"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Credit cards: know your rights and responsibilities",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards.html",
+    "file": "web\\credit-cards\\rights-credit-cards.md",
+    "words": 68,
+    "page_modified": "2025-10-22"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "How credit cards work",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+    "file": "web\\credit-cards\\credit-card-work.md",
+    "words": 2349,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Choosing a credit card",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+    "file": "web\\credit-cards\\choose-credit-card.md",
+    "words": 2355,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Joint credit cards",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/joint-credit-card.html",
+    "file": "web\\credit-cards\\joint-credit-card.md",
+    "words": 374,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Paying off your credit card",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+    "file": "web\\credit-cards\\pay-off-credit-card.md",
+    "words": 908,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Using your credit card responsibly",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/use-credit-responsibly.html",
+    "file": "web\\credit-cards\\use-credit-responsibly.md",
+    "words": 665,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Credit card balance insurance",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/balance-insurance.html",
+    "file": "web\\credit-cards\\balance-insurance.md",
+    "words": 1956,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Cancelling your credit card",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/cancel-credit-card.html",
+    "file": "web\\credit-cards\\cancel-credit-card.md",
+    "words": 296,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Getting a credit card: know your rights",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html",
+    "file": "web\\credit-cards\\rights-credit-cards_right-to-information.md",
+    "words": 1461,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "credit-cards",
+    "title": "Using your credit card: know your rights and responsibilities",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/using-your-credit-card.html",
+    "file": "web\\credit-cards\\rights-credit-cards_using-your-credit-card.md",
+    "words": 824,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgages",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html",
+    "file": "web\\mortgages\\index.md",
+    "words": 315,
+    "page_modified": "2025-11-04"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgages: know your rights",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages.html",
+    "file": "web\\mortgages\\rights-mortgages.md",
+    "words": 115,
+    "page_modified": "2025-10-22"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Choosing a mortgage that is right for you",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html",
+    "file": "web\\mortgages\\choose-mortgage.md",
+    "words": 2990,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Preparing to get a mortgage",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html",
+    "file": "web\\mortgages\\preparing-mortgage.md",
+    "words": 538,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Getting preapproved for a mortgage",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html",
+    "file": "web\\mortgages\\preapproval-qualify-mortgage.md",
+    "words": 955,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "How much you need for a down payment",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+    "file": "web\\mortgages\\down-payment.md",
+    "words": 865,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage terms and amortization",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/mortgage-terms-amortization.html",
+    "file": "web\\mortgages\\mortgage-terms-amortization.md",
+    "words": 1111,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Interest on mortgages",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/interest-on-mortgages.html",
+    "file": "web\\mortgages\\interest-on-mortgages.md",
+    "words": 1060,
+    "page_modified": "2024-02-23"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Breaking your mortgage contract",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html",
+    "file": "web\\mortgages\\break-mortgage-contract.md",
+    "words": 967,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage fees: Prepayment penalties",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
+    "file": "web\\mortgages\\reduce-prepayment-penalties.md",
+    "words": 1175,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage relief options",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/relief-options.html",
+    "file": "web\\mortgages\\relief-options.md",
+    "words": 2125,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage payment deferrals",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/mortgage-deferrals.html",
+    "file": "web\\mortgages\\mortgage-deferrals.md",
+    "words": 1521,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Paying off your mortgage faster",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/pay-mortgage-faster.html",
+    "file": "web\\mortgages\\pay-mortgage-faster.md",
+    "words": 501,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Optional mortgage insurance products",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/optional-insurance-products.html",
+    "file": "web\\mortgages\\optional-insurance-products.md",
+    "words": 1343,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Discharging a mortgage",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/mortgage-discharge.html",
+    "file": "web\\mortgages\\mortgage-discharge.md",
+    "words": 952,
+    "page_modified": "2025-09-25"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Renewing your mortgage",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html",
+    "file": "web\\mortgages\\renew-mortgage.md",
+    "words": 1071,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Getting a mortgage: know your rights",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/applying-for-mortgage.html",
+    "file": "web\\mortgages\\rights-mortgages_applying-for-mortgage.md",
+    "words": 1255,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage prepayment: know your rights",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/rights-prepayments.html",
+    "file": "web\\mortgages\\rights-mortgages_rights-prepayments.md",
+    "words": 1129,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage security: know your rights",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/rights-mortgage-security.html",
+    "file": "web\\mortgages\\rights-mortgages_rights-mortgage-security.md",
+    "words": 324,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Mortgage life insurance: know your rights",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/rights-mortgage-life-insurance.html",
+    "file": "web\\mortgages\\rights-mortgages_rights-mortgage-life-insurance.md",
+    "words": 331,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Paying your mortgage when experiencing financial difficulties",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html",
+    "file": "web\\mortgages\\rights-mortgages_financial-difficulties.md",
+    "words": 1612,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Home equity lines of credit",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+    "file": "web\\mortgages\\home-equity-line-credit.md",
+    "words": 2065,
+    "page_modified": "2025-10-15"
+  },
+  {
+    "topic": "mortgages",
+    "title": "Borrowing against home equity",
+    "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+    "file": "web\\mortgages\\borrow-home-equity.md",
+    "words": 1120,
+    "page_modified": "2025-10-15"
+  }
+]
